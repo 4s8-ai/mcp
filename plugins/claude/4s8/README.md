@@ -16,7 +16,7 @@ After the plugin is added, open the list of connected servers in Claude Code, ch
 ## What is included
 
 - 4S8 server with three tools: list the checks, run a check, get the result of a run.
-- Skill that picks the right check and shows its result with its sources.
+- Skill that picks the right check and shows its result as a designed report with every finding, source and date.
 
 ## Checks
 
