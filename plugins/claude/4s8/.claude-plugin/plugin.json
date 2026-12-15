@@ -1,0 +1,26 @@
+{
+  "name": "4s8",
+  "version": "0.1.0",
+  "description": "Document checks for investigations, compliance and security reviews, each finding tied to its source. Runs on your 4S8 account.",
+  "author": {
+    "name": "4S8",
+    "url": "https://4s8-ai.com"
+  },
+  "homepage": "https://4s8-ai.com",
+  "repository": "https://github.com/4s8-ai/mcp",
+  "keywords": [
+    "investigations",
+    "compliance",
+    "evidence",
+    "timeline",
+    "policy-review",
+    "adverse-media",
+    "source-reliability",
+    "entity-mapping",
+    "document-review",
+    "journalists",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://4s8-ai.com/privacy-policy/",
+  "license": "MIT"
+}

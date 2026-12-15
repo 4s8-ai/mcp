@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "4s8": {
+      "type": "http",
+      "url": "https://app.4s8-ai.com/v1/mcp"
+    }
+  }
+}
