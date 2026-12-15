@@ -9,7 +9,7 @@
       "name": "4s8",
       "source": "./plugins/claude/4s8",
       "description": "Document checks for investigations, compliance and security reviews, each finding tied to its source.",
-      "version": "0.1.0"
+      "version": "0.2.0"
     }
   ]
 }
