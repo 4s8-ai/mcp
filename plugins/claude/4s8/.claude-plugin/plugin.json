@@ -1,6 +1,6 @@
 {
   "name": "4s8",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Document checks for investigations, compliance and security reviews, each finding tied to its source. Runs on your 4S8 account.",
   "author": {
     "name": "4S8",

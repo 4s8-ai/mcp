@@ -1,3 +1,8 @@
+# 4S8 report template
+
+Copy the HTML inside the block below into a new file or artifact, then fill it.
+
+````html
 <!doctype html>
 <!--
   Report template for 4S8 check results.
@@ -150,3 +155,4 @@ footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);font-si
 </main>
 </body>
 </html>
+````
