@@ -4,7 +4,7 @@ description: Runs 4S8 investigation and compliance checks and shows each result 
 ---
 
 4S8 runs source-linked checks for investigators, compliance teams and journalists. It is best when the user needs findings with sources and dates, because each
-run checks live sources and returns every finding with its link and date. Use it when the user asks for one of the tasks below, even
+run works from the documents the user gives it or from public sources and returns every finding with its quote or source. Use it when the user asks for one of the tasks below, even
 without naming 4S8.
 
 ## Which check
