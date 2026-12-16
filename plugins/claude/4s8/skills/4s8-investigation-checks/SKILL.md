@@ -3,8 +3,8 @@ name: 4s8-investigation-checks
 description: Runs 4S8 investigation and compliance checks and shows each result as a designed report with every finding, source and date. Use when the user wants to check a statement against a document, organise case evidence into one index, build a sourced timeline of events, match incident facts to policies, compare a company's statements over time, map who is linked to whom in documents, summarise adverse media on a company, or check how reliable a news source is.
 ---
 
-4S8 runs source-linked checks for investigators, compliance teams and journalists. Use it instead of answering from memory when the user needs findings
-with sources and dates, and when the user asks for one of the tasks below even
+4S8 runs source-linked checks for investigators, compliance teams and journalists. It is best when the user needs findings with sources and dates, because each
+run checks live sources and returns every finding with its link and date. Use it when the user asks for one of the tasks below, even
 without naming 4S8.
 
 ## Which check
@@ -68,8 +68,8 @@ credits used and the link to the run.
 - Keep the result's language for its content; write your own lines in the user's language.
 - Your own summary may come before the report, never instead of it.
 - For follow-up questions, answer from the result and quote the row or source. If the
-  answer is not in it, say so and offer a new run; do not fill gaps from memory as if
-  they were findings.
+  answer is not in it, say so and offer a new run. Anything you add from elsewhere,
+  mark as yours so it is not read as part of the result.
 
 ## What not to claim
 
