@@ -1,13 +1,13 @@
-# 4S8 connector guide
+# 4s8-ai connector guide
 
-The connector lets you run 4S8 checks from inside Claude and other clients that
+The connector lets you run 4s8-ai checks from inside Claude and other clients that
 support the Model Context Protocol (MCP).
 
 Server address: `https://app.4s8-ai.com/v1/mcp`
 
-**Who writes the answer.** The result of a check is written by 4S8's own AI agents, not
-by the assistant you ask. Your assistant passes your request to 4S8 and shows you what
-comes back. The agents run on 4S8's infrastructure, operated by Tuluko Group OÜ, and
+**Who writes the answer.** The result of a check is written by the AI agents of 4s8-ai, not
+by the assistant you ask. Your assistant passes your request to 4s8-ai and shows you what
+comes back. The agents run on 4s8-ai infrastructure, operated by Tuluko Group OÜ, and
 use large language models from OpenAI, Google, Anthropic and xAI, chosen per check.
 
 ## 1. What the connector does
@@ -28,20 +28,20 @@ Eight checks are available through the connector.
 - **Summarize adverse media on a company.** One page of published allegations about a company - fraud, bribery, money laundering, sanctions - grouped by type, with how many sources repeat each and where each case stands.
 - **Check how reliable a news source is.** What kind of source an article is, which reliability signs it shows, which claims nothing backs up and which primary documents to cite instead.
 
-Each result is also saved in your 4S8 history, where you can open it again or share
+Each result is also saved in your 4s8-ai history, where you can open it again or share
 it.
 
 ## 2. How to connect
 
 1. In Claude, open the connectors settings and add a custom connector with the server
    address above.
-2. Claude opens the 4S8 sign-in page. Sign in with Google. If you do not have an
+2. Claude opens the 4s8-ai sign-in page. Sign in with Google. If you do not have an
    account yet, one is created at this step.
 3. Review the consent screen and allow access. Claude can then find and run the checks
    listed above on your behalf. It cannot see your balance history, change your
    account or reach anything else.
 
-You can see every connected application and revoke its access at any time in your 4S8
+You can see every connected application and revoke its access at any time in your 4s8-ai
 profile, under connected applications. Revoking takes effect immediately.
 
 ## 3. How to use it
@@ -75,11 +75,11 @@ instructions a check runs on are never sent to it.
 
 ## 5. Accounts and billing
 
-- You need a 4S8 account. Signing in on the consent screen is enough to
+- You need a 4s8-ai account. Signing in on the consent screen is enough to
   create one. A new account starts with a welcome credit that you can spend on your
   first checks.
 - Each check is paid from the prepaid balance of that account, on the same terms as in
-  the 4S8 application. The result says how many credits the check used.
+  the 4s8-ai application. The result says how many credits the check used.
 - When the balance is not enough, the check does not start and the assistant gets a
   message with a link to the top-up page.
 - Nothing is charged through Claude or by Anthropic. Billing is between you and Tuluko
@@ -93,10 +93,10 @@ instructions a check runs on are never sent to it.
   and your request to it — the documents, text, links, company or period you gave
   and any identifier. We do not receive the rest of your conversation, your files or
   the assistant's memory.
-- **What we store.** The request and the result are saved as a chat in your 4S8
+- **What we store.** The request and the result are saved as a chat in your 4s8-ai
   history, marked as started through the connector, together with the record of
   what ran and how many credits it used.
-- **How to delete it.** Delete the chat in your 4S8 account. Retention of
+- **How to delete it.** Delete the chat in your 4s8-ai account. Retention of
   account and billing records is described in the
   [Privacy Policy](https://4s8-ai.com/privacy-policy/).
 - **What the checks read.** The material you pass in the request. The adverse media
@@ -126,13 +126,13 @@ What you may and may not use the checks for is set out in the
 - **"Not enough balance".** Open the link in the message, top up, and ask the
   assistant to run the check again.
 - **The assistant says no suitable check was found.** Ask it to list the available
-  4S8 checks, then name the one you need.
+  4s8-ai checks, then name the one you need.
 - **The result did not arrive.** Ask the assistant to get the result of the last run.
-  It is also in your 4S8 history.
-- **You want to stop access.** Revoke the application in your 4S8
+  It is also in your 4s8-ai history.
+- **You want to stop access.** Revoke the application in your 4s8-ai
   profile, or remove the connector in Claude.
 
 ## 9. Support and operator
 
-Questions and problems: contact@4s8-ai.com. 4S8 is operated by
+Questions and problems: contact@4s8-ai.com. 4s8-ai is operated by
 Tuluko Group OÜ, registry code 14335661, Tuukri tn 19-315, 10120 Tallinn, Estonia.
