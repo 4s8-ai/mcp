@@ -1,12 +1,12 @@
-# 4S8 for AI agents
+# 4s8-ai for AI agents
 
-Run 4S8 checks from inside Claude and other AI agents. You give your documents, notes
-or links in plain words; the agent finds the right check, runs it on your 4S8 account
+Run 4s8-ai checks from inside Claude and other AI agents. You give your documents, notes
+or links in plain words; the agent finds the right check, runs it on your 4s8-ai account
 and returns the result with every finding tied to its quote or source.
 
-**Who writes the answer.** The result of a check is written by 4S8's own AI agents, not
-by the assistant you ask. Your assistant passes your request to 4S8 and shows you what
-comes back. The agents run on 4S8's infrastructure, operated by Tuluko Group OÜ, and
+**Who writes the answer.** The result of a check is written by the AI agents of 4s8-ai, not
+by the assistant you ask. Your assistant passes your request to 4s8-ai and shows you what
+comes back. The agents run on 4s8-ai infrastructure, operated by Tuluko Group OÜ, and
 use large language models from OpenAI, Google, Anthropic and xAI, chosen per check.
 
 ## Your documents
@@ -46,7 +46,7 @@ claude plugin marketplace add 4s8-ai/mcp
 claude plugin install 4s8@4s8
 ```
 
-Then run `/mcp`, select 4S8 and sign in.
+Then run `/mcp`, select 4s8 and sign in.
 
 **Other agents.** Any client that supports remote MCP servers with OAuth can use the
 same address. The ready-made plugin folder is in [`plugins/`](plugins/).
@@ -70,5 +70,5 @@ one. A new account starts with a welcome credit for your first checks.
 
 ## Support and operator
 
-Questions and problems: contact@4s8-ai.com. 4S8 is operated by Tuluko Group OÜ,
+Questions and problems: contact@4s8-ai.com. 4s8-ai is operated by Tuluko Group OÜ,
 registry code 14335661, Tuukri tn 19-315, 10120 Tallinn, Estonia.
